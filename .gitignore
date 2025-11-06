@@ -1,0 +1,4 @@
+# Ignore common build and temp files
+/.vscode/
+/__pycache__/
+/infra/outputs.txt
